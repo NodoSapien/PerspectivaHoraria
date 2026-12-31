@@ -1,5 +1,17 @@
 # PerspectivaHoraria ⬡
 
+<!-- animated-readme:start -->
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/readme/hero-mobile.svg" />
+  <img src="./assets/readme/hero.svg" width="100%" alt="PerspectivaHoraria: Arma tu horario universitario arrastrando secciones; los choques se detectan solos." />
+</picture>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/readme/flow-mobile.svg" />
+  <img src="./assets/readme/flow.svg" width="100%" alt="Período → Secciones → Horario → Choques → NRC" />
+</picture>
+<!-- animated-readme:end -->
+
 Una herramienta web interactiva y moderna para la planificación y consolidación de horarios universitarios en la Escuela de Ingeniería en Informática (UCAB Caracas).
 
 Permite visualizar la oferta académica de múltiples períodos, organizar las secciones mediante **drag & drop** o **click/tap**, detectar conflictos de horarios automáticamente, calcular la carga de horas semanales y copiar fácilmente los NRCs seleccionados al portapapeles.

@@ -1,0 +1,67 @@
+{
+  "repo": "NodoSapien/PerspectivaHoraria",
+  "lang": "es",
+  "accent": "violet",
+  "motif": "blueprint",
+  "title": "PerspectivaHoraria",
+  "tagline": {
+    "text": "Arma tu horario universitario arrastrando secciones; los choques se detectan solos.",
+    "evidence": {
+      "file": "README.md",
+      "quote": "organizar las secciones mediante **drag & drop** o **click/tap**, detectar conflictos de horarios automáticamente"
+    }
+  },
+  "badge": {
+    "text": "Ingeniería Informática · UCAB Caracas",
+    "evidence": {
+      "file": "README.md",
+      "quote": "Escuela de Ingeniería en Informática (UCAB Caracas)"
+    }
+  },
+  "scenes": [
+    "hero",
+    "flow"
+  ],
+  "flow": [
+    {
+      "title": "Período",
+      "detail": "Elige el lapso académico",
+      "evidence": {
+        "file": "README.md",
+        "quote": "Selección dinámica de lapsos académicos"
+      }
+    },
+    {
+      "title": "Secciones",
+      "detail": "Por código o por semestre",
+      "evidence": {
+        "file": "README.md",
+        "quote": "Agrupa las secciones ordenadas alfabéticamente por código de asignatura."
+      }
+    },
+    {
+      "title": "Horario",
+      "detail": "Arrastra o toca para colocarlas",
+      "evidence": {
+        "file": "README.md",
+        "quote": "Arrastra secciones hacia la cuadrícula o simplemente haz click/tap sobre las tarjetas"
+      }
+    },
+    {
+      "title": "Choques",
+      "detail": "Se marcan en rojo",
+      "evidence": {
+        "file": "README.md",
+        "quote": "Resaltado visual en rojo e indicación de solapamientos entre bloques horarios."
+      }
+    },
+    {
+      "title": "NRC",
+      "detail": "Copia la lista en un clic",
+      "evidence": {
+        "file": "README.md",
+        "quote": "Copia en un solo click la lista de NRCs"
+      }
+    }
+  ]
+}
